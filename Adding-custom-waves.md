@@ -1,5 +1,6 @@
 So, you want to make your own waves? Good!
-// note, <value> is the value that you want, without the <>.
+
+**Note**, `<value>` is the value that you want, without the <>.
 
 Before doing this little mod, some knowledge.
 1) The max. waves levels are 20.
