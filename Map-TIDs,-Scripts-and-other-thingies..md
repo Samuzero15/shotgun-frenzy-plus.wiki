@@ -1,6 +1,21 @@
-# Mapping TIDs and Scripts for new Maps.
+## Scripts
 
-## Monster spawning TIDs
+| Script Number | Arg1 | Arg2 | Arg3 | Description | 
+| ------------- | ---- | ---- | ---- | ----------- |
+| 106 | 1 | 1 | - | Restocks Health (If GenLab Building is researched, for SF) |
+| 106 | 2 | 1 | - | Restocks Ammo  (If Armory Building is researched, for SF) |
+| 106 | 4 | 1 | - | Restocks Health |
+| 106 | 3 | 1 | - | Restocks Ammo |
+| 130 | - | - | - | Boots Commander Terminal | 
+| 140 | 1 | - | - | Exits Sector |
+| 140 | - | - | - | Enter Sector |  
+| 155 | 1 | - | - | Boots Ammo Terminal |
+| 155 | 10 | - | - | Boots Health Terminal | 
+| 155 | 20 | - | - | Boots Mech Terminal |  
+
+## Mapping TIDs and Scripts for new Maps.
+
+### Monster spawning TIDs
 
 | TID Number | Name | CF | SF | SD |
 | --- | ---------------- | --- | --- | --- |
@@ -14,7 +29,7 @@
 | 117 | Mon. Spawnspot (Hard Level)            | ✅ | ✅ | ✅ |
 | 118 | Guardian monster spawned               | ✅ | ✅ | ❌ |
 
-## Adaptative Spawnspot TIDs
+### Adaptative Spawnspot TIDs
 
 | TID Number | Name | CF | SF | SD |
 | --- | ---------------- | --- | --- | --- |
@@ -28,7 +43,7 @@
 | 208 | Base Mon. Spawnspot (Medium level)     | ✅ | ✅ | ✅ |
 | 209 | Base Mon. Spawnspot (Hard Level)       | ✅ | ✅ | ✅ |
 
-## Sector Battery / Cores TIDs
+### Sector Battery / Cores TIDs
 
 | TID Number | Name | CF | SF | SD |
 | --- | ------------------- | --- | -- | --- |
@@ -37,7 +52,7 @@
 | 103 | Sector 3 Battery    | ✅ | ✅ | ❌ |
 | 104 | Base Core           | ✅ | ✅ | ✅ |
 
-## Teleport spots when entering and exiting sectors.
+### Teleport spots when entering and exiting sectors.
 
 | TID Number | Name | CF | SF | SD |
 | --- | ------------------------ | --- | -- | --- |
@@ -45,7 +60,7 @@
 | 122 | Sector 2 Teleport Spot   | ✅ | ✅ | ❌ |
 | 123 | Sector 3 Teleport Spot   | ✅ | ✅ | ❌ |
 
-## Commander TIDs
+### Commander TIDs
 
 | TID Number | Name | CF | SF | SD |
 | --- | ------------------------ | --- | -- | --- |
