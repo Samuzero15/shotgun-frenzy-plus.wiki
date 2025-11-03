@@ -49,7 +49,7 @@
 
 | TID Number | Name | CF | SF | SD |
 | --- | ------------------------ | --- | -- | --- |
-| 130 | Sector 1 Teleport Spot   | ❌ | ✅ | ❌ |
+| 130 | Commander Camera     | ❌ | ✅ | ❌ |
 | 131 | Camera Min Y Limit   | ❌ | ✅ | ❌ |
 | 132 | Camera Max Y Limit   | ❌ | ✅ | ❌ |
 | 133 | Camera Min X Limit   | ❌ | ✅ | ❌ |
