@@ -118,9 +118,9 @@ AddDeployable, str item_actor, int max_items, str cvar_price, str lang_data, [bo
 Adds a general item to be sold in the **Ammo Terminal**.
 
 ### Syntax
-\`\`\`
+```
 AddItem, str item_actor, int max_items, str cvar_price, str lang_data, [bool show_in_hud], [bool not_in_classic], [str for_class]
-\`\`\`
+```
 
 ### Parameters
 | Parameter | Type | Description |
