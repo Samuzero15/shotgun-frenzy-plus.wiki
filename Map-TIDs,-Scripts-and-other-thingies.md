@@ -1,4 +1,6 @@
-## Scripts
+## Mapping TIDs and Scripts for new Maps.
+
+### Scripts
 
 | Script Number | Arg1 | Arg2 | Arg3 | Description | 
 | ------------- | ---- | ---- | ---- | ----------- |
@@ -12,8 +14,6 @@
 | 155 | 1 | - | - | Boots Ammo Terminal |
 | 155 | 10 | - | - | Boots Health Terminal | 
 | 155 | 20 | - | - | Boots Mech Terminal |  
-
-## Mapping TIDs and Scripts for new Maps.
 
 ### Monster spawning TIDs
 
