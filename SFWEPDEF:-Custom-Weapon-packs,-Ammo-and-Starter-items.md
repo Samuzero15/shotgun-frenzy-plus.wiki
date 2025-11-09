@@ -103,7 +103,7 @@ Defines the **starting item** for each player class.
 
 ### Syntax
 ```
-StarterItem, str player_class, str inventory_item, int amount, [bool weapon_equip]
+StarterItem, str player_class, str inventory_item, [int amount]
 ```
 
 ### Parameters
@@ -111,8 +111,23 @@ StarterItem, str player_class, str inventory_item, int amount, [bool weapon_equi
 | :--- | :--- | :--- |
 | **\`player_class\`** | \`string\` | The player class this starting item is for. |
 | **\`inventory_item\`** | \`string\` | The inventory item or actor name. |
-| **\`amount\`** | \`int\` | The quantity of the item. |
-| **\`weapon_equip\`** | \`bool\` (Optional) | If **\`true\`**, attempts to equip the item as a weapon upon spawning. |
+| **\`amount\`** | \`int\` (Optional) | The quantity of the item. |
+
+---
+
+## StarterWeapon
+Defines the **starting weapon** for each player class, you need this in order to equip it as soon as the map loads.
+
+### Syntax
+```
+StarterWeapon, str player_class, str weapon_actor
+```
+
+### Parameters
+| Parameter | Type | Description |
+| :--- | :--- | :--- |
+| **\`player_class\`** | \`string\` | The player class this starting item is for. |
+| **\`weapon_actor\`** | \`string\` | The weapon actor to equip. |
 
 ---
 
