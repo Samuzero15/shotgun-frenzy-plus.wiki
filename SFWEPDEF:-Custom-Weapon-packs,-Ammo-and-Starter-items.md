@@ -27,7 +27,7 @@ Defines the properties for a weapon's ammo type **without a pack**. This is typi
 
 ### Syntax
 ```
-addweaponnopack, str weapon_Actor, str lang_str, str icon, [str only_for_classes]
+addweaponnopack, str weapon_Actor, str lang_str, [str only_for_classes]
 ```
 
 ### Parameters
@@ -35,7 +35,6 @@ addweaponnopack, str weapon_Actor, str lang_str, str icon, [str only_for_classes
 | :--- | :--- | :--- |
 | **\`weapon_Actor\`** | \`string\` | The actor or class name representing the weapon. |
 | **\`lang_str\`** | \`string\` | The language string identifier for the weapon's display name. |
-| **\`icon\`** | \`string\` | The icon or sprite name used for the weapon in the UI. |
 | **\`only_for_classes\`** | \`string\` (Optional) | Restricts the weapon to specific player classes (space-separated). **\`0\`** means everyone can use it. |
 
 ---
@@ -45,7 +44,7 @@ Defines the properties for a weapon's ammo type, to be **added inside a pack**.
 
 ### Syntax
 ```
-addweapon, str lang_pack_str, str weapon_actor, str lang_wep_str, str icon, str cvar_recycle_price, [str only_for_classes]
+addweapon, str lang_pack_str, str weapon_actor, str lang_wep_str, str cvar_recycle_price, [str only_for_classes]
 ```
 
 ### Parameters
@@ -54,7 +53,6 @@ addweapon, str lang_pack_str, str weapon_actor, str lang_wep_str, str icon, str 
 | **\`lang_pack_str\`** | \`string\` | The language keyword of the pack to add the weapon into. |
 | **\`weapon_actor\`** | \`string\` | The weapon actor to be used. |
 | **\`lang_wep_str\`** | \`string\` | The language keyword for the weapon name and description. |
-| **\`icon\`** | \`string\` | The sprite to show for the Terminal. |
 | **\`cvar_recycle_price\`** | \`string\` | The cvar to control the recycle price on the terminal. |
 | **\`only_for_classes\`** | \`string\` (Optional) | Restricts the weapon to specific player classes (space-separated). **\`0\`** means everyone can use it. |
 
