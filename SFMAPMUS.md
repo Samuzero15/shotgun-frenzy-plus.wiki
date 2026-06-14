@@ -1,6 +1,19 @@
 # SFMAPMUS: Map Music and Endings
 
-This document outlines the syntax and parameters used by the `SFMAPMUS` lump for map soundtrack and ending music configuration.
+SFMAPMUS is a custom lump that defines the music used in certain moments of the game, including changing the music for .
+
+## Quick Links
+- [Parsing Notes](#parsing-notes)
+- [DefaultMusic](#defaultmusic)
+- [AddMapMusic](#addmapmusic)
+- [Supported Argument Styles](#supported-argument-styles)
+
+## Parsing Notes
+- Command names are case-insensitive.
+- The shared lump parser supports `//` and `/* ... */` comments.
+
+- String values may be quoted.
+- Arguments are comma-separated.
 
 ## DefaultMusic
 Defines the default soundtrack values used when a map does not override a specific field.
@@ -55,9 +68,11 @@ AddMapMusic, str map, [str main], [str old], [str boss], [str endevent], [str en
 3. Named arguments (`key=value`).
 4. Mixed positional + named in the same command.
 
-When both positional and named are present for the same field, named value wins.
+When both positional and named are present for the same field, named value takes priority.
 
-### Examples
+---
+
+## Examples
 ```
 DefaultMusic, "*", "*", "NONELIVE", "D_END1", "D_END2", "D_END3", "D_END4", "D_IN"
 

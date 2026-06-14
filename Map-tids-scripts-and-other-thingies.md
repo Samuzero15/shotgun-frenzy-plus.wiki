@@ -1,5 +1,7 @@
 ## Mapping TIDs and Scripts for new Maps.
 
+For ACS architecture and module-level documentation, see [ACS: important systems](/Samuzero15/shotgun-frenzy-plus/wiki/acs-important-systems).
+
 ### Scripts
 
 | Script Number | Arg1 | Arg2 | Arg3 | Description | 
