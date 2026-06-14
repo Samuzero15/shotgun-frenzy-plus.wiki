@@ -8,6 +8,7 @@
 
 - [Adding Custom Waves](/Samuzero15/shotgun-frenzy-plus/wiki/Adding-custom-waves)
 - [Map TIDs, Scripts and Other Thingies](/Samuzero15/shotgun-frenzy-plus/wiki/Map-tids-scripts-and-other-thingies)
+- [ACS Compiler Notes](/Samuzero15/shotgun-frenzy-plus/wiki/ACS-Compiler-Notes)
 - [ACS: Important Systems](/Samuzero15/shotgun-frenzy-plus/wiki/ACS-important-systems)
 
 ## Custom Lumps
