@@ -1,29 +1,42 @@
-# Shotgun Frenzy Plus Sidebar
+# Shotgun Frenzy Plus Documentation
 
 ## Main
 
 - [Home](/Samuzero15/shotgun-frenzy-plus/wiki/Home)
-- [Project Guides](/Samuzero15/shotgun-frenzy-plus/wiki/Home#guides)
-- [Custom Lumps Sidebar](/Samuzero15/shotgun-frenzy-plus/wiki/_Sidebar-Custom-Lumps)
-- [SamuTerm Sidebar](/Samuzero15/shotgun-frenzy-plus/wiki/_Sidebar-SamuTerm)
 
 ## Guides
 
 - [Adding Custom Waves](/Samuzero15/shotgun-frenzy-plus/wiki/Adding-custom-waves)
 - [Map TIDs, Scripts and Other Thingies](/Samuzero15/shotgun-frenzy-plus/wiki/Map-tids-scripts-and-other-thingies)
 - [ACS: Important Systems](/Samuzero15/shotgun-frenzy-plus/wiki/ACS-important-systems)
-- [SamuTerm Framework](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Framework)
 
 ## Custom Lumps
 
-- [SFITMDEF](/Samuzero15/shotgun-frenzy-plus/wiki/SFITMDEF)
-- [SFWEPDEF](/Samuzero15/shotgun-frenzy-plus/wiki/SFWEPDEF)
-- [SFMAPMUS](/Samuzero15/shotgun-frenzy-plus/wiki/SFMAPMUS)
-- [SFMWAVES](/Samuzero15/shotgun-frenzy-plus/wiki/SFMWAVES)
+- [SFITMDEF: Items, Runes, Powerups and Drops](/Samuzero15/shotgun-frenzy-plus/wiki/SFITMDEF)
+- [SFWEPDEF: Custom Weapon Packs, Ammo and Starter Items](/Samuzero15/shotgun-frenzy-plus/wiki/SFWEPDEF)
+- [SFMAPMUS: Map Music and Endings](/Samuzero15/shotgun-frenzy-plus/wiki/SFMAPMUS)
+- [SFMWAVES: Enemy Wave Set Registry](/Samuzero15/shotgun-frenzy-plus/wiki/SFMWAVES)
 
-## SamuTerm
+## SamuTerm Core
 
 - [Framework Index](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Framework)
 - [Terminal](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Terminal)
-- [Execution](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Execution)
+- [Variables](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Variables)
+- [Layouts](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Layouts)
 - [Components](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Components)
+- [Input](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Input)
+- [Display](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Display)
+- [Execution](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Execution)
+- [Example Executes](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Example-Executes)
+
+## SamuTerm Components
+
+- [Component: Cursor](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Cursor)
+- [Component: Image Buttons](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Image-Buttons)
+- [Component: String Buttons](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-String-Buttons)
+- [Component: Labels](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Labels)
+- [Component: Images](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Images)
+- [Component: Panels](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Panels)
+- [Component: Numeric Input](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Numeric-Input)
+- [Component: Prompt](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Prompt)
+- [Component: Toast](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)-Comp-Toast)
