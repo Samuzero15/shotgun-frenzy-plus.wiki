@@ -2,6 +2,12 @@
 
 Welcome to the Shotgun Frenzy Plus documentation hub.
 
+## Navigation
+
+- [Project Sidebar](/Samuzero15/shotgun-frenzy-plus/wiki/_Sidebar)
+- [Custom Lumps Sidebar](/Samuzero15/shotgun-frenzy-plus/wiki/_Sidebar-Custom-Lumps)
+- [SamuTerm Sidebar](/Samuzero15/shotgun-frenzy-plus/wiki/_Sidebar-SamuTerm)
+
 ## Guides
 
 - [Adding custom waves](/Samuzero15/shotgun-frenzy-plus/wiki/adding-custom-waves)
