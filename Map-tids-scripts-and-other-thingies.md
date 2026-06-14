@@ -1,4 +1,6 @@
-## Mapping TIDs and Scripts for new Maps.
+# Map TIDs, Scripts and Other Thingies
+
+Mapping TIDs and scripts for new maps.
 
 For ACS architecture and module-level documentation, see [ACS: important systems](/Samuzero15/shotgun-frenzy-plus/wiki/acs-important-systems).
 
@@ -31,7 +33,7 @@ For ACS architecture and module-level documentation, see [ACS: important systems
 | 117 | Mon. Spawnspot (Hard Level)            | ✅ | ✅ | ✅ |
 | 118 | Guardian monster spawned               | ✅ | ✅ | ❌ |
 
-### Adaptative Spawnspot TIDs
+### Adaptive Spawnspot TIDs
 
 | TID Number | Name | CF | SF | SD |
 | --- | ---------------- | --- | --- | --- |

@@ -1,6 +1,6 @@
-# SFWEPDEF: Custom Weapon packs, Ammo and Starter items
+# SFWEPDEF: Custom Weapon Packs, Ammo and Starter Items
 
-SFWEPDEF is a custom lump that is used to define weapons, ammo and starter items for each player, which they can be bought on the ammo terminal, or restocked on the Health and Ammo restock pads.
+SFWEPDEF is a custom lump that is used to define weapons, ammo and starter items for each player, which can be bought on the ammo terminal, or restocked on the Health and Ammo restock pads.
 
 Items defined here can be used inside the monster drops table, it also defines new items, powerups and runes that can be sold on the Health Terminal and shown on the Item HUD.
 

@@ -103,7 +103,7 @@ AddRune, int rune_tier_1_4, str rune_giver, str rune_power, str title, str butto
 ---
 
 ## AddHidden
-Adds a item that is not sold on any shop terminal, but it is defined and shown on the Item Hud.
+Adds an item that is not sold on any shop terminal, but it is defined and shown on the Item HUD.
 
 ### Syntax
 ```

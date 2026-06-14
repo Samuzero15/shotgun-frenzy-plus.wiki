@@ -1,3 +1,5 @@
+# Adding Custom Waves
+
 So, you want to make your own waves? Good!
 
 **Note**, `<value>` is the value that you want, without the <>.
@@ -17,7 +19,7 @@ With that out of the way, here you have the full recipe.
 		/* the name of the actor is important. so do not mistake it!
 		FPSpawn_<index letter of your set><difficulty 1st letter (E=Easy, M=Medium, H=Hard, B=Boss)><Wave number (1-20)>
 		and the dropitem command must call any of the FPSSpot_<monster> actors 
-		(refered in the fp_aidspawn_spot.dec file in the core>Actors>monsters>Spawners), 
+		(referred in the fp_aidspawn_spot.dec file in the core>Actors>monsters>Spawners), 
 		the random chance and the weight numbers are optional. More info about RandomSpawner here:
 		https://zdoom.org/wiki/Classes:RandomSpawner
 
@@ -29,7 +31,7 @@ With that out of the way, here you have the full recipe.
 		stop}}
 
 		Remember, the only wave you must add is the wave 1, the rest of the waves are optional too.
-		If you don't define a wave, the script will use the last sucessful spawner.
+		If you don't define a wave, the script will use the last successful spawner.
 		And if you don't add the first wave, the spawner will go back to the default spawner.
 		*/
 		Actor FPSpawn_<index letter of your set>E1 : RandomSpawner { // this is a must.
@@ -117,7 +119,7 @@ With that out of the way, here you have the full recipe.
 2) If working in wad file, make sure the `<libname>` lump is inside of the A_Start and A_End.
 If in pk3, do not worry about it, slade can do it for you~.
 
-3) If you did'nt done it yet, make a LOADACS lump. And then put your library name called `"<libname>"` inside it.
+3) If you have not done so yet, make a LOADACS lump. Then put your library name `"<libname>"` inside it.
 
 DONE! Now you can add your own custom waves with ease!
 
