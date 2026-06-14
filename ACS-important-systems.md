@@ -155,7 +155,7 @@ Includes:
 Summary:
 - The current terminal is not a single screen script; it is a modular ACS mini-framework.
 
-See also: [Samu-Terminal: ACS Framework Functions](/Samuzero15/shotgun-frenzy-plus/wiki/Samu-Terminal-framework)
+See also: [SamuTerm Framework](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Framework)
 
 ## 9) Recommended Extension Points
 
