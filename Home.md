@@ -4,11 +4,11 @@ Welcome to the Shotgun Frenzy Plus documentation hub.
 
 ## Guides
 
-- [Adding custom waves](adding-custom-waves.md)
-- [Map TIDs, scripts and other thingies](map-tids-scripts-and-other-thingies.md)
+- [Adding custom waves](/Samuzero15/shotgun-frenzy-plus/wiki/adding-custom-waves)
+- [Map TIDs, scripts and other thingies](/Samuzero15/shotgun-frenzy-plus/wiki/map-tids-scripts-and-other-thingies)
 
 ## Lump References
 
-- [SFITMDEF: Items, Runes, Powerups and Drops](SFITMDEF.md)
-- [SFWEPDEF: Custom Weapon packs, Ammo and Starter items](SFWEPDEF.md)
-- [SFMAPMUS: Map Music and Endings](SFMAPMUS.md)
+- [SFITMDEF: Items, Runes, Powerups and Drops](/Samuzero15/shotgun-frenzy-plus/wiki/SFITMDEF)
+- [SFWEPDEF: Custom Weapon packs, Ammo and Starter items](/Samuzero15/shotgun-frenzy-plus/wiki/SFWEPDEF)
+- [SFMAPMUS: Map Music and Endings](/Samuzero15/shotgun-frenzy-plus/wiki/SFMAPMUS)
