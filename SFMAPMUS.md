@@ -1,4 +1,4 @@
-# SFMAPMUS: Map Music and Endings
+# SFMAPMUS: Custom Map Music
 
 SFMAPMUS is a custom lump that defines the music used in certain moments of the game, including changing the music for .
 

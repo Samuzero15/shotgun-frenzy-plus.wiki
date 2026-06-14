@@ -1,4 +1,4 @@
-# SFMWAVES: Enemy Wave Set Registry
+# SFMWAVES: Custom Demon Waves
 
 SFMWAVES is a custom lump that is used to define new monster waves, selectable with the game settings.
 

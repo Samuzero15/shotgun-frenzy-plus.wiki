@@ -15,7 +15,7 @@ Welcome to the Shotgun Frenzy Plus documentation hub.
 
 ## Lump References
 
-- [SFITMDEF: Items, Runes, Powerups and Drops](/Samuzero15/shotgun-frenzy-plus/wiki/SFITMDEF)
+- [SFITMDEF: Custom Items, Runes, Powerups and Drops](/Samuzero15/shotgun-frenzy-plus/wiki/SFITMDEF)
 - [SFWEPDEF: Custom Weapon Packs, Ammo and Starter Items](/Samuzero15/shotgun-frenzy-plus/wiki/SFWEPDEF)
-- [SFMAPMUS: Map Music and Endings](/Samuzero15/shotgun-frenzy-plus/wiki/SFMAPMUS)
-- [SFMWAVES: Enemy Wave Set Registry](/Samuzero15/shotgun-frenzy-plus/wiki/SFMWAVES)
+- [SFMAPMUS: Custom Map Music](/Samuzero15/shotgun-frenzy-plus/wiki/SFMAPMUS)
+- [SFMWAVES: Custom Demon waves](/Samuzero15/shotgun-frenzy-plus/wiki/SFMWAVES)

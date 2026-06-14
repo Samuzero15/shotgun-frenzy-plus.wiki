@@ -1,4 +1,4 @@
-# SFITMDEF: Items, Runes, Powerups and Drops.
+# SFITMDEF: Custom Items, Runes, Powerups and Drops
 
 SFITMDEF is a custom lump that is used to define items, runes, powerups, item drops from monsters and more.
 
