@@ -45,11 +45,14 @@ SFMWAVES is a custom lump that is used to define new monster waves, selectable w
 
 ---
 
-## Spawner Naming Contract
+## Spawner Naming Suffic
+
+You must define these random spawners in a Decorate file, the reason of why it's defined like this, is because it gives more freedom of choices for the spawners to create different monsters for the waves.
+
 `index` must match your actor naming convention:
 
 ```
-FPSpawn_<Index><Difficulty><Level>
+Actor FPSpawn_<Index><Difficulty><Level> : RandomSpawner {}
 ```
 
 Where:
