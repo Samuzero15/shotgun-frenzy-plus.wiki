@@ -1,6 +1,6 @@
 # ACS Compiler Notes
 
-This project uses **zt-Bcc** as its ACS compiler.
+This project uses **zt-bcc** as its ACS compiler.
 
 ## Why This Matters
 
