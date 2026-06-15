@@ -19,17 +19,6 @@ SFMWAVES is a custom lump that is used to define new monster waves, selectable w
 - String values may be quoted.
 - Arguments are comma-separated.
 
-## What SFMWAVES Does
-`SFMWAVES` is read by `fp_AISet.acs` through:
-
-```
-ACS_NamedExecuteWithResult("LumpRead_LoadFile", "SFMWAVES", "SFPlus_AISet_SFMWAVESReadLine");
-```
-
-Each valid line registers one selectable enemy set used by:
-- `sfp_monsterset`
-- `SFPlus_ListEnemySets`
-
 ---
 
 ## Line Format
