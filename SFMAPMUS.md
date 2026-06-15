@@ -2,7 +2,7 @@
 
 SFMAPMUS is a custom lump that defines the music used in certain moments of the game, including changing the music for .
 
-## Quick Links
+## Index
 - [Parsing Notes](#parsing-notes)
 - [DefaultMusic](#defaultmusic)
 - [AddMapMusic](#addmapmusic)

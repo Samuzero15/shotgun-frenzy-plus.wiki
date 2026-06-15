@@ -1,17 +1,16 @@
 # SFMWAVES: Custom Demon Waves
 
-SFMWAVES is a custom lump that is used to define new monster waves, selectable with the game settings.
+SFMWAVES is a custom lump used to define new monster wave sets that can be selected through the game settings.
+
+Defining a set here is enough for the project to load that monster wave definition, as long as the matching `FPSpawn_...` actors also exist.
 
 
-## Quick Links
+## Index
 - [Parsing Notes](#parsing-notes)
-- [What SFMWAVES Does](#what-sfmwaves-does)
 - [Line Format](#line-format)
 - [Rules and Limits](#rules-and-limits)
 - [Spawner Naming Contract](#spawner-naming-contract)
 - [Examples](#examples)
-- [Troubleshooting](#troubleshooting)
-- [Related](#related)
 
 ## Parsing Notes
 - Command names are case-insensitive where command tokens are used.
@@ -42,12 +41,13 @@ SFMWAVES is a custom lump that is used to define new monster waves, selectable w
 - Maximum registered sets: **50**.
 - If `boss_start_level` is `0`, ACS internally stores it as `-1` (boss levels effectively disabled).
 - Script-level wave range is **1..20**.
+- Once the line is present in `SFMWAVES`, the set is available when the game starts.
 
 ---
 
-## Spawner Naming Suffic
+## Spawner Naming Contract
 
-You must define these random spawners in a Decorate file, the reason of why it's defined like this, is because it gives more freedom of choices for the spawners to create different monsters for the waves.
+You must define these random spawners in a Decorate file. This format is used because it gives you more freedom when building different monster combinations for the waves.
 
 `index` must match your actor naming convention:
 

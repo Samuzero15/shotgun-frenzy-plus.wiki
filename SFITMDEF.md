@@ -5,7 +5,7 @@ SFITMDEF is a custom lump that is used to define items, runes, powerups, item dr
 Items defined here can be used inside the monster drops table, it also defines new items, powerups and runes that can be sold on the Health Terminal and shown on the Item HUD.
 
 
-## Quick Links
+## Index
 - [Parsing Notes](#parsing-notes)
 - [ItemDrop](#itemdrop)
 - [ItemDropChampion](#itemdropchampion)

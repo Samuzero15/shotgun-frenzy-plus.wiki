@@ -38,10 +38,10 @@ Important guardian states:
 - 3: attack
 - 4: defeat
 
-Gametype IDs:
-- 0: Combat Frenzy
-- 1: Shotgun Frenzy
-- 5: Survival Defender
+Gametype constants:
+- `INTDB_GAMETYPE_COMBATFRENZY`: Combat Frenzy
+- `INTDB_GAMETYPE_SHOTGUNFRENZY`: Shotgun Frenzy
+- `INTDB_GAMETYPE_SURVIVALDEFENDER`: Survival Defender
 
 ## 3) Configuration by Map Type
 
@@ -92,7 +92,7 @@ Key points:
 - Maximum sets: 50
 - Maximum levels per set: 20
 - Loaded from lump `SFMWAVES` via parser (`LumpRead_LoadFile`)
-- Set registration through `AISet_Add`
+- Set availability is driven by the lines defined in `SFMWAVES`
 - In-game listing:
   - `SFPlus_ListEnemySets`
   - `SFPlus_ListEnemySetsClientsided`
@@ -160,7 +160,7 @@ See also: [SamuTerm Framework](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--
 ## 9) Recommended Extension Points
 
 If you want to extend ACS without breaking base flow:
-- Register new wave sets through `SFMWAVES` + `AISet_Add`
+- Register new wave sets through `SFMWAVES` and matching `FPSpawn_...` actors
 - Adjust mode defaults in each `fp_*.acs` `SFPlus_DefaultVars`
 - Add map-local scripts in each `mapname.acs` without touching `f_IntDB` unless truly needed
 - Reuse existing scripts 106/130/155 for mapping compatibility

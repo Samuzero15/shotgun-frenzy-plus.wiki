@@ -8,10 +8,10 @@ Welcome to the Shotgun Frenzy Plus documentation hub.
 
 ## Guides
 
-- [Adding Custom Waves](/Samuzero15/shotgun-frenzy-plus/wiki/adding-custom-waves)
-- [Map TIDs, Scripts and Other Thingies](/Samuzero15/shotgun-frenzy-plus/wiki/map-tids-scripts-and-other-thingies)
+- [Adding Custom Waves](/Samuzero15/shotgun-frenzy-plus/wiki/Adding-custom-waves)
+- [Map TIDs, Scripts and Other Thingies](/Samuzero15/shotgun-frenzy-plus/wiki/Map-tids-scripts-and-other-thingies)
 - [ACS Compiler Notes](/Samuzero15/shotgun-frenzy-plus/wiki/ACS-Compiler-Notes)
-- [ACS: Important Systems](/Samuzero15/shotgun-frenzy-plus/wiki/acs-important-systems)
+- [ACS: Important Systems](/Samuzero15/shotgun-frenzy-plus/wiki/ACS-important-systems)
 - [SamuTerm Framework](/Samuzero15/shotgun-frenzy-plus/wiki/(SamuTerm)--Framework)
 
 ## Lump References

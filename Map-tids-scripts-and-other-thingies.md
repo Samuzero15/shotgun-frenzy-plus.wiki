@@ -2,7 +2,7 @@
 
 Mapping TIDs and scripts for new maps.
 
-For ACS architecture and module-level documentation, see [ACS: important systems](/Samuzero15/shotgun-frenzy-plus/wiki/acs-important-systems).
+For ACS architecture and module-level documentation, see [ACS: Important Systems](/Samuzero15/shotgun-frenzy-plus/wiki/ACS-important-systems).
 
 ### Scripts
 
