@@ -75,6 +75,7 @@ Functions:
 - `NumInput_setLabelText(int id, str string)`
 - `NumInput_setColor(int id, int color)`
 - `NumInput_setLoopValues(int id, int loop)`
+- `NumInput_SetLabelOffsets(int ni, int offx, int offy)`
 
 Parameters:
 - `id`: Numeric input id.
@@ -92,12 +93,15 @@ Parameters:
 - `string`: Value label template, such as `{n} / {M}`.
 - `color`: Shared color for the widget.
 - `loop`: Whether min/max wrap around.
+- `offx`, `offy`: Fixed-point offsets applied to the value label position (relative to its default centered position).
 
 Example:
 ```c
 NumInput_setMinValue(numId, 1);
 NumInput_setMaxValue(numId, 10);
 NumInput_setLabelText(numId, "Wave {n} / {M}");
+
+NumInput_SetLabelOffsets(numId, 0.0, 16.0); // shift label 16px down
 ```
 
 ## Lifecycle and Update Functions
